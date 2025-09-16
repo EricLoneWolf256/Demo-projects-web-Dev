@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rotating Circle</title>
+    <style>
+         body, html {
+            margin: 0;
+            padding: 0;
+            height: 100%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background-color: #f0f0f0; /* Optional: Add a background color */
+        }
+        .main-container {
+            width: 300px;
+            height: 300px;
+            position: relative;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        .ring {
+            width: 100%;
+            height: 100%;
+            border: 5px solid;
+            border-radius: 50%;
+            position: absolute;
+        }
+        .one {
+            border-color: red;
+            animation: animate01 5s ease-in-out infinite;
+        }
+        .two {
+            border-color: blue;
+            animation: animate02 5s ease-in infinite;
+        }
+        .three {
+            border-color: green;
+            animation: animate03 5s ease-out infinite;
+        }
+        @keyframes animate01 {
+            0% {
+                transform: rotate(0deg);
+                width: 100%;
+            }
+            50% {
+                width: 40%;
+            }
+            100% {
+                transform: rotate(360deg);
+            }
+        }
+        @keyframes animate02 {
+            0% {
+                transform: rotate(0deg);
+                width: 100%;
+            }
+            50% {
+                width: 40%;
+            }
+            100% {
+                transform: rotate(360deg);
+            }
+        }
+        @keyframes animate03 {
+            0% {
+                transform: rotate(0deg);
+                width: 100%;
+            }
+            50% {
+                width: 40%;
+            }
+            100% {
+                transform: rotate(360deg);
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="main-container">
+        <div class="ring one"></div>
+        <div class="ring two"></div>
+        <div class="ring three"></div>
+    </div>
+</body>
+</html>

@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rotating Rings Around Globe</title>
+    <style>
+         body, html {
+            margin: 0;
+            padding: 0;
+            height: 100%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background-color: #f0f0f0; /* Optional: Add a background color */
+        }
+        /* Main container to center everything */
+        .main-container {
+            width: 300px;
+            height: 300px;
+            position: relative;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            
+        }
+
+        /* Globe styling */
+        .globe {
+            width: 100px; /* Adjust size of the globe */
+            height: 100px;
+            border-radius: 50%;
+            background-image: url('https://upload.wikimedia.org/wikipedia/commons/thumb/8/8a/Earth_%2816530938850%29.jpg/800px-Earth_%2816530938850%29.jpg'); /* Use a globe image */
+            background-size: cover;
+            position: absolute;
+            z-index: 1; /* Ensure the globe is above the rings */
+        }
+
+        /* Ring styling */
+        .ring {
+            width: 100%;
+            height: 100%;
+            border: 5px solid;
+            border-radius: 50%;
+            position: absolute;
+            animation-duration: 5s;
+            animation-timing-function: linear;
+            animation-iteration-count: infinite;
+        }
+
+        /* Individual ring colors and animations */
+        .one {
+            border-color: red;
+            animation-name: rotate-ring;
+        }
+        .two {
+            border-color: blue;
+            animation-name: rotate-ring;
+            animation-delay: -1.66s; /* Delay to create a staggered effect */
+        }
+        .three {
+            border-color: green;
+            animation-name: rotate-ring;
+            animation-delay: -3.33s; /* Delay to create a staggered effect */
+        }
+
+        /* Animation for rotating the rings around the globe */
+        @keyframes rotate-ring {
+            0% {
+                transform: rotate(0deg) translateX(px) rotate(0deg); /* Adjust translateX for the radius */
+            }
+            100% {
+                transform: rotate(360deg) translateX(60px) rotate(-360deg); /* Adjust translateX for the radius */
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="main-container">
+        <!-- Globe -->
+        <div class="globe"></div>
+
+        <!-- Rings -->
+        <div class="ring one"></div>
+        <div class="ring two"></div>
+        <div class="ring three"></div>
+    </div>
+</body>
+</html>

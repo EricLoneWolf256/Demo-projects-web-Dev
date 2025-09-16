@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Spinner</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body{
+            background-color: black;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            margin-top: 30px;
+
+        }
+        .spinner:hover{
+            background-image: url(Afrocenchix_Locs_with_fade.webp);
+            background-size: cover;
+            animation: none;
+
+        }
+        .spinner{
+            width: 350px;
+            height: 350px;
+            background-color: hsla(0, 0%, 88%, 0.616);
+            border: 16px solid black;
+            border-top-color: aqua;
+            border-right-color: red;
+            border-bottom-color:cyan;
+            border-left-color: yellow;
+            background-image: url(Afrocenchix_Locs_with_fade.webp);
+            border-radius: 50%;
+            margin-top: 40px;
+            animation: spin 0.9s linear infinite;
+
+        }
+        @keyframes spin{
+            0% {
+                transform: rotate(0);
+            }
+            100%{
+                transform: rotate(360deg);
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="spinner"></div>
+</body>
+</html>

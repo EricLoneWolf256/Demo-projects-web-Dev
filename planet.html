@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Solar System Animation</title>
+    <style>
+        body {
+            margin: 0;
+            height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background-color: black;
+            overflow: hidden;
+            background-image: url('https://www.transparenttextures.com/patterns/starry-night.png');
+            background-size: cover;
+        }
+        .container {
+            font-size: 10px;
+            width: 40em;
+            height: 40em;
+            position: relative;
+        }
+        .sun {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            width: 10em;
+            height: 10em;
+            background-color: yellow;
+            border-radius: 50%;
+            transform: translate(-50%, -50%);
+            box-shadow: 0 0 3em white;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 2em;
+            color: black;
+        }
+        .planet {
+            position: absolute;
+            border-style: solid;
+            border-color: white transparent transparent transparent;
+            border-width: 0.1em 0.1em 0 0;
+            border-radius: 50%;
+        }
+        .planet::before {
+            content: "";
+            position: absolute;
+            border-radius: 50%;
+        }
+
+        /* Mercury */
+        .mercury {
+            top: 7em;
+            left: 7em;
+            width: 26em;
+            height: 26em;
+            animation: orbit 8.8s linear infinite;
+        }
+        .mercury::before {
+            top: 1.5em;
+            right: 1.5em;
+            width: 1.5em;
+            height: 1.5em;
+            background-color: gray;
+        }
+        
+        /* Venus */
+        .venus {
+            top: 6em;
+            left: 6em;
+            width: 28em;
+            height: 28em;
+            animation: orbit 22.5s linear infinite;
+            color: aliceblue;
+        }
+        .venus::before {
+            top: 2em;
+            right: 2em;
+            width: 2.5em;
+            height: 2.5em;
+            background-color: goldenrod;
+        }
+
+        /* Earth */
+        .earth {
+            top: 5em;
+            left: 5em;
+            width: 30em;
+            height: 30em;
+            animation: orbit 36.5s linear infinite;
+            color: aliceblue;
+        }
+        .earth::before {
+            top: 2.8em;
+            right: 2.8em;
+            width: 3em;
+            height: 3em;
+            background-color: aqua;
+        }
+
+        /* Mars */
+        .mars {
+            top: 4em;
+            left: 4em;
+            width: 32em;
+            height: 32em;
+            animation: orbit 68.7s linear infinite;
+            color: aliceblue;
+        }
+        .mars::before {
+            top: 3.5em;
+            right: 3.5em;
+            width: 2.2em;
+            height: 2.2em;
+            background-color: red;
+            color: aliceblue;
+        }
+
+        /* Jupiter */
+        .jupiter {
+            top: 0;
+            left: 0;
+            width: 40em;
+            height: 40em;
+            animation: orbit 433.3s linear infinite;
+            color: aliceblue;
+        }
+        .jupiter::before {
+            top: 5em;
+            right: 5em;
+            width: 5em;
+            height: 5em;
+            background-color: orange;
+        }
+
+        /* Saturn */
+        .saturn {
+            top: -5em;
+            left: -5em;
+            width: 50em;
+            height: 50em;
+            animation: orbit 1075.6s linear infinite;
+            color: aliceblue;
+
+        }
+        .saturn::before {
+            top: 6em;
+            right: 6em;
+            width: 4.5em;
+            height: 4.5em;
+            background-color: burlywood;
+        }
+
+        /* Uranus */
+        .uranus {
+            top: -10em;
+            left: -10em;
+            width: 60em;
+            height: 60em;
+            animation: orbit 3068.7s linear infinite;
+            color: aliceblue;
+        }
+        .uranus::before {
+            top: 7em;
+            right: 7em;
+            width: 4em;
+            height: 4em;
+            background-color: lightblue;
+        }
+
+        /* Neptune */
+        .neptune {
+            top: -15em;
+            left: -15em;
+            width: 70em;
+            height: 70em;
+            animation: orbit 6019s linear infinite;
+            color: aliceblue;
+        }
+        .neptune::before {
+            top: 8em;
+            right: 8em;
+            width: 3.8em;
+            height: 3.8em;
+            background-color: blue;
+        }
+
+        /* Moon */
+        .moon {
+            top: 0;
+            right: 0;
+            width: 8em;
+            height: 8em;
+            animation: orbit 2.7s linear infinite;
+            color: aliceblue;
+        }
+        .moon::before {
+            top: 0.8em;
+            right: 0.2em;
+            width: 1.2em;
+            height: 1.2em;
+            background-color: silver;
+        }
+
+        @keyframes orbit {
+            to {
+                transform: rotate(360deg);
+            }
+        }
+
+        /* Add other planets here... */
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="sun">SUN</div>
+        <div class="planet mercury">Mercury</div>
+        <div class="planet venus">Venus</div>
+        <div class="planet earth">
+            <div class="moon">Moon</div>
+        </div>
+        <!-- Add more planets here -->
+        <div class="planet mars">Mars</div>
+        <div class="planet jupiter">Jupiter</div>
+        <div class="planet saturn">Saturn</div>
+        <div class="planet uranus">Uranus</div>
+        <div class="planet neptune">Neptune</div>
+    </div>
+</body>
+</html>

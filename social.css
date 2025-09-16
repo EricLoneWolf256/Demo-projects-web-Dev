@@ -1,0 +1,119 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background: #dde1ed;
+}
+
+.social-menu {
+    position: relative;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 16px;
+}
+
+.social-icon {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.social-icon a {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 40px;
+    height: 40px;
+    background: #fff;
+    border-radius: 50%;
+    text-decoration: none;
+    box-shadow: 0 4px 4px rgba(0, 0, 0, 0.3);
+    transform: translateY(0) scale(1);
+    transition: all 0.3s ease;
+}
+
+.social-icon:hover a {
+    transform: translateY(-6px) scale(1.2);
+}
+
+.social-icon a i {
+    font-size: 18px;
+    color: #000;
+    transition: color 0.3s ease;
+}
+
+.social-icon span {
+    position: absolute;
+    top: 45px;
+    font-size: 16px;
+    opacity: 0;
+    transition: all 0.3s ease;
+}
+
+.social-icon:hover span {
+    opacity: 1;
+    transform: translateY(10px);
+}
+
+/* Social Media Colors */
+.social-icon:nth-child(1):hover a {
+    background: #487c9f;
+}
+.social-icon:nth-child(1):hover a i,
+.social-icon:nth-child(1):hover span {
+    color: #064481;
+}
+
+.social-icon:nth-child(2):hover a {
+    background: #3b5998;
+}
+.social-icon:nth-child(2):hover a i,
+.social-icon:nth-child(2):hover span {
+    color: #264a93;
+}
+
+.social-icon:nth-child(3):hover a {
+    background: #983f85;
+}
+.social-icon:nth-child(3):hover a i,
+.social-icon:nth-child(3):hover span {
+    color: #c32aa3;
+}
+
+.social-icon:nth-child(4):hover a {
+    background: #373232;
+}
+.social-icon:nth-child(4):hover a i,
+.social-icon:nth-child(4):hover span {
+    color: #211f1f;
+}
+
+.social-icon:nth-child(5):hover a {
+    background: #975555;
+}
+.social-icon:nth-child(5):hover a i,
+.social-icon:nth-child(5):hover span {
+    color: #ff0000;
+}
+
+.social-icon:nth-child(6):hover a {
+    background: #406c84;
+}
+.social-icon:nth-child(6):hover a i,
+.social-icon:nth-child(6):hover span {
+    color: #0077b5;
+}
+
+.social-icon:hover a i {
+    color: #fff;
+}
